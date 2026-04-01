@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Portfolio Guntur</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f5f6fa;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        header {
+            background: #8c94f7;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+
+        nav a:hover {
+            background: rgba(255,255,255,0.2);
+        }
+
+        /* HERO */
+        .hero {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .hero h1 {
+            font-size: 32px;
+        }
+
+        /* PROFILE */
+        .profile {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .profile img {
+            width: 200px;
+            border-radius: 10px;
+        }
+
+        section {
+            background: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        /* SKILL */
+        .skill {
+            margin-bottom: 15px;
+        }
+
+        .bar {
+            height: 10px;
+            background: #ddd;
+            border-radius: 10px;
+        }
+
+        .fill {
+            height: 10px;
+            background: #8c94f7;
+            border-radius: 10px;
+        }
+
+        /* PROJECT */
+        .projects {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            flex: 1 1 250px;
+            background: #eee;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        /* FORM */
+        input, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+        }
+
+        button {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #8c94f7;
+            color: white;
+            margin-top: 20px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 600px) {
+            .profile {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Guntur</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#profile">Profile</a>
+        <a href="#skill">Skill</a>
+        <a href="#project">Project</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>Halo, gua Guntur 👋</h1>
+        <p>Web Developer Pemula yang lagi belajar jadi pro</p>
+    </section>
+
+    <!-- PROFILE -->
+    <section id="profile" class="profile">
+        <img src="Guntur.jpeg">
+        <div>
+            <p>Halo nama gua Guntur</p>
+            <p>umur gua 20 tahun</p>
+            <p>hobi gua gaming dan coding</p>
+        </div>
+    </section>
+
+    <!-- SKILL -->
+    <section id="skill">
+        <h2>Skill</h2>
+
+        <div class="skill">
+            <p>HTML</p>
+            <div class="bar"><div class="fill" style="width: 80%"></div></div>
+        </div>
+
+        <div class="skill">
+            <p>CSS</p>
+            <div class="bar"><div class="fill" style="width: 70%"></div></div>
+        </div>
+
+        <div class="skill">
+            <p>JavaScript</p>
+            <div class="bar"><div class="fill" style="width: 50%"></div></div>
+        </div>
+    </section>
+
+    <!-- PROJECT -->
+    <section id="project">
+        <h2>Project</h2>
+
+        <div class="projects">
+            <div class="card">
+                <h3>Website Biodata</h3>
+                <p>Website pertama gua</p>
+            </div>
+
+            <div class="card">
+                <h3>Coming Soon</h3>
+                <p>Project berikutnya 😎</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Contact</h2>
+
+        <form>
+            <input type="text" placeholder="Nama">
+            <input type="email" placeholder="Email">
+            <button>Kirim</button>
+        </form>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Guntur</p>
+</footer>
+
+<script>
+    document.querySelector("form").addEventListener("submit", function(e) {
+        e.preventDefault();
+        alert("Mantap! Pesan lu masuk 😎");
+    });
+</script>
+
+</body>
+</html>
